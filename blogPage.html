@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+    <ul>
+        <li><a href="index.html">About Me</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="blogPage.html">Tech Blog</a></li>
+    </ul>
+</nav>
+
+<div class="blogTemplatePage">
+    <!-- Blog content goes here, use DIV --> 
+     
+    <div class="bloggingIntro">
+        <h1> Tech blog</h1>
+        <p> Here you will find my technical report on the things that I have interest in. Due to the nature of this hosting site, 
+            I will not be able to use php to smartly load blog posts from a database. Instead, I will be manually adding blog posts in HTML format as and when I write them. I might use javascript in the future to make this process easier.
+        </p>
+    </div>
+
+
+    <div class="blog">
+        <h2> Using javascript to subsitude php</h2>
+        <small> Date: 1 Feb 2026</small>
+        <p>Blog post content goes here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum vestibulum. Cras venenatis euismod malesuada. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Doloribus ab excepturi non distinctio perspiciatis cum voluptatibus. Eaque quisquam quod aspernatur possimus debitis commodi odit quae ad. Ducimus, deleniti! Laborum, obcaecati. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Adipisci sunt, eveniet quasi, optio inventore tempora porro harum nulla sapiente numquam, consequuntur ea fugit ducimus ut doloribus totam ullam voluptas eos. Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque, ad quia fugiat quisquam inventore officia quo placeat ab delectus similique! Cumque facere maiores officiis vero ea at? Veritatis, optio vel.</p>
+
+    </div>
+
+    <div class="blog">
+        <h2>Learning GitHub commands </h2>
+        <small> Date: 2 Feb 2026</small>
+        <h4> Initisation of repository </h4>
+        <p> First of all. Make your SSD key. This is the command that worked for me: </p>
+        <code> ssh-keygen -t ed25519 -C "your_email@example.com" </code>
+        <p> This generates your key, keep pressing enter for default settings. It is recommended to add a passphrase for security reasons.</p>
+        <p> Now, start up your ssh agent and add your private file key inside it. You start the agent by typing:</p>
+        <code> eval "$(ssh-agent -s)"</code>
+        <p> It will simply echo back the process ID of the agent. You don't have to do anything with the ID.</p>
+        <p> Now, add the private key to the agent.</p>
+        <code> ssh-add ~/.ssh/id_ed25519 </code> 
+        <p> Now, paste this in your terminal. and copy the output returned into the SSH key to add to your githib account.</p>
+        <code> cat ~/.ssh/id_ed25519.pub </code>
+        <p> Opening the file itself will give a bunch of random letters and numbers. That is NOT what you paste into github. Github yelled at me that it was invalid.</p>
+        <p> Check if it works, it might take some time for it to complete its action:</p>
+        <code> ssh -T git@github.com </code>
+        <p> It will say: Hi USERNAME! You've successfully authenticated, but GitHub does not provide shell access. This is normal and correct.</p>
+</p>
+
+        <h4> First commit</h4>
+        <p> I already have a couple of files in my computer so I have to upload it to the repository. Also, make sure the terminal is at the target folder destination. This below initialises a new repository.  </p>
+        <code> git init </code>
+        <p> Check what branch you are on: </p>
+        <code> git branch </code>
+        <p> Move </p>
+        <p> Then you add the files in the directory with: </p>
+        <code> git add [full file name here.xyz]</code>
+
+
+    </div>
+
+</div>   <!-- page template div  -->
+<footer>
+    <p> © 2026 All rights reserved.</p>
+</footer>
+
+</body>
+</html>
